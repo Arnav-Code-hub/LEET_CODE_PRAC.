@@ -47,6 +47,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Arnav-Code-hub/LEET_CODE_PRAC./tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/Arnav-Code-hub/LEET_CODE_PRAC./tree/master/0020-valid-parentheses) |
 | [0709-to-lower-case](https://github.com/Arnav-Code-hub/LEET_CODE_PRAC./tree/master/0709-to-lower-case) |
 ## Dynamic Programming
 |  |
@@ -84,6 +85,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Arnav-Code-hub/LEET_CODE_PRAC./tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/Arnav-Code-hub/LEET_CODE_PRAC./tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
@@ -93,4 +95,8 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Arnav-Code-hub/LEET_CODE_PRAC./tree/master/0206-reverse-linked-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Arnav-Code-hub/LEET_CODE_PRAC./tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
